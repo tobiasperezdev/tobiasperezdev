@@ -8,7 +8,7 @@ Desarrollador de software en Argentina enfocado en construir productos digitales
 
 ### Proyectos y foco actual
 
-[Anulus AI](https://github.com/centinela-ia-argentina)** *(ex Centinela IA)* — Plataforma B2B de inteligencia operativa y análisis de documentación crítica para flujos legales, notariales e inmobiliarios.
+- **[Anulus AI](https://github.com/centinela-ia-argentina)** *(ex Centinela IA)* — Plataforma B2B de inteligencia operativa y análisis de documentación crítica para flujos legales, notariales e inmobiliarios.
 - **[AI Andes Studio](https://github.com/tobiasperezdev/ai-andes-studio)** — Desarrollo de sistemas web, automatización de procesos e integración de flujos con IA aplicada.
 - **Sistemas, Datos & Ciberdefensa** — Modelado y consultas SQL orientadas a análisis operacional, administración de entornos Linux virtualizados y fundamentos de seguridad en redes y aplicaciones.
 
